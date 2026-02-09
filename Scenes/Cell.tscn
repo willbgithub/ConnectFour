@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://3jqf8eaq0oel"]
+
+[ext_resource type="Script" uid="uid://dy0e2nuufmlly" path="res://Scripts/cell.gd" id="1_jgku0"]
+[ext_resource type="Texture2D" uid="uid://dcos4prysmqsb" path="res://Sprites/gridCenter.png" id="1_rdgq0"]
+
+[node name="Cell" type="Control" unique_id=202492545]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1052.0
+offset_bottom = -548.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jgku0")
+
+[node name="Shell" type="TextureRect" parent="." unique_id=1679576163]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+texture = ExtResource("1_rdgq0")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="mouse_entered" from="." to="." method="_on_selected"]
+[connection signal="mouse_exited" from="." to="." method="_on_unselected"]

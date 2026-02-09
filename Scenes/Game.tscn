@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://bhyw61gg5dkhv"]
+
+[ext_resource type="Script" uid="uid://blc2v5jn5wgux" path="res://Scripts/game.gd" id="1_gl6un"]
+[ext_resource type="PackedScene" uid="uid://3jqf8eaq0oel" path="res://Scenes/Cell.tscn" id="1_iukft"]
+
+[node name="Game" type="Control" unique_id=499307333 node_paths=PackedStringArray("cellBoard", "diskBoard")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gl6un")
+cellBoard = NodePath("CellBoard")
+diskBoard = NodePath("DiskBoard")
+
+[node name="Background" type="ColorRect" parent="." unique_id=2030849166]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3519114, 0.46514517, 0.6233701, 1)
+
+[node name="CellBoard" type="GridContainer" parent="." unique_id=1144053550]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 7
+
+[node name="Cell" parent="CellBoard" unique_id=202492545 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell2" parent="CellBoard" unique_id=983024478 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell3" parent="CellBoard" unique_id=1081339750 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell4" parent="CellBoard" unique_id=331290671 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell5" parent="CellBoard" unique_id=712672142 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell6" parent="CellBoard" unique_id=1067242947 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell7" parent="CellBoard" unique_id=600439828 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell8" parent="CellBoard" unique_id=434122840 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell9" parent="CellBoard" unique_id=719235040 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell10" parent="CellBoard" unique_id=1729688243 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell11" parent="CellBoard" unique_id=627706464 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell12" parent="CellBoard" unique_id=1333023431 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell13" parent="CellBoard" unique_id=289134924 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell14" parent="CellBoard" unique_id=531373375 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell15" parent="CellBoard" unique_id=548347808 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell16" parent="CellBoard" unique_id=1825098823 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell17" parent="CellBoard" unique_id=1989656987 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell18" parent="CellBoard" unique_id=1634457981 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell19" parent="CellBoard" unique_id=226372547 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell20" parent="CellBoard" unique_id=1456295725 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell21" parent="CellBoard" unique_id=740723641 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell22" parent="CellBoard" unique_id=1243964710 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell23" parent="CellBoard" unique_id=648548155 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell24" parent="CellBoard" unique_id=661558441 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell25" parent="CellBoard" unique_id=1901870953 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell26" parent="CellBoard" unique_id=1398066508 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell27" parent="CellBoard" unique_id=783067600 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell28" parent="CellBoard" unique_id=872119629 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell29" parent="CellBoard" unique_id=111682638 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell30" parent="CellBoard" unique_id=1388379491 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell31" parent="CellBoard" unique_id=1707762822 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell32" parent="CellBoard" unique_id=1702584440 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell33" parent="CellBoard" unique_id=977617453 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell34" parent="CellBoard" unique_id=2133022597 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell35" parent="CellBoard" unique_id=1321095577 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell36" parent="CellBoard" unique_id=1436586990 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell37" parent="CellBoard" unique_id=1462646681 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell38" parent="CellBoard" unique_id=27362285 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell39" parent="CellBoard" unique_id=1954355172 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell40" parent="CellBoard" unique_id=1656014250 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell41" parent="CellBoard" unique_id=1346297913 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="Cell42" parent="CellBoard" unique_id=490905265 instance=ExtResource("1_iukft")]
+layout_mode = 2
+
+[node name="DiskBoard" type="Control" parent="." unique_id=963929920]
+layout_mode = 1
+anchor_left = 0.19600001
+anchor_top = 0.037
+anchor_right = 0.804
+anchor_bottom = 0.96300006
+offset_left = 0.20799255
+offset_top = 0.024000168
+offset_right = -0.20800781
+offset_bottom = -0.024047852
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

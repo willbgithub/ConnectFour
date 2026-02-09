@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Player" format=3 uid="uid://dm8nfsarht6q5"]
+
+[ext_resource type="Script" uid="uid://dxw8scvapusdc" path="res://Scripts/Player.gd" id="1_8qnqw"]
+
+[resource]
+script = ExtResource("1_8qnqw")
+playerName = "Player 2"
+playerColor = Color(1, 1, 0, 1)
+metadata/_custom_type_script = "uid://dxw8scvapusdc"
